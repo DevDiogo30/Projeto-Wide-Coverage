@@ -1,0 +1,10 @@
+* {margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif;}
+header {margin: 47px 36px 206px 42px;}
+.link-header {color: #17233D; font-size: 14px; font-weight: 400; line-height:21px; margin-right: 36px; }
+.button-header {width: 124px; height: 51px; border-radius: 6px; border: 1px solid #4CB538; background: #6FBF44; color: #FFF; font-size: 16px; font-weight: 500; line-height:24px; letter-spacing: 1px;}
+img {margin: 183px 96px 10px 121px; }
+section {display: inline-block; position: relative; bottom: 30px ; margin-bottom: 100px;}
+.container-1 {display: inline-block; margin-bottom: 100px;}
+h1 {width: 582px; font-size: 62px; font-weight: 700; line-height: 82px; letter-spacing: 0.596px; }
+p {width: 493px; height: 99px; color: #4B505A; font-size: 18px; font-weight: 400; line-height: 33px; letter-spacing: 0.5px;}
+.button-main {color:blue; font-size: 18px; font-weight: 500; line-height:27px; letter-spacing: 1px; line-height: 27px; margin-top: 100px; }
